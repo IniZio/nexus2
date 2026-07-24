@@ -1,0 +1,40 @@
+# Groundwork run ledgers and local orchestration state
+.groundwork/
+
+# Generated prototype evidence and harness output
+evidence/
+artifacts/
+out/
+tmp/
+*.log
+*.jsonl
+boot-benchmark.csv
+harness-run-summary.md
+**/trace-*.json
+**/trace-*.jsonl
+sandbox-audit.log
+strace-capture.txt
+credential-scan-report.txt
+git-status-before-after.txt
+volume-snapshot.tar
+agent-session-log.jsonl
+tui-screenshot-sequence.gif
+egress-proxy-log.json
+replay-trace.json
+linear-mock-responses.log
+pr-payload.json
+htop-capture.txt
+before-after-state.diff
+logs/
+
+# Editor / OS
+.DS_Store
+.idea/
+.vscode/
+*.swp
+*~
+
+# Local env
+.env
+.env.*
+!.env.example
